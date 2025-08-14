@@ -1,8 +1,9 @@
 {
-  "app_id": "121cfc16",
+  "app_id": "ec633b31",
   "root": ".",
   "name": "JibuAfrica",
   "integrations": {
     "cordova": {}
   }
 }
+
